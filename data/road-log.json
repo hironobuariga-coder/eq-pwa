@@ -1,12 +1,24 @@
 [
   {
-    "ts": "2026-12-01T06:14:12+09:00",
+    "ts": "2026-12-01T19:42:34+09:00",
     "closures": [],
     "rawCount": 0
   },
   {
-    "ts": "2026-12-01T19:42:34+09:00",
-    "closures": [],
-    "rawCount": 0
+    "ts": "2026-12-02T17:48:12+09:00",
+    "closures": [
+      {
+        "road": "道央",
+        "section": "長万部IC⇔豊浦IC",
+        "direction": "",
+        "status": "通行止め",
+        "reason": "",
+        "startTime": "",
+        "source": "e_nexco_official_site",
+        "firstSeenTs": "2026-12-02T03:00:00.000Z",
+        "lastSeenTs": "2026-12-02T03:00:00.000Z"
+      }
+    ],
+    "rawCount": 1
   }
 ]
