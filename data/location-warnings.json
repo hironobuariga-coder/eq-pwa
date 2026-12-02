@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-01 20:32:23+09:00",
+  "generated": "2026-12-02 18:22:59+09:00",
   "locations": {
-    "higashi_rc": {
-      "label": "東RC",
-      "cityPrefix": "川崎市",
-      "areas": [
-        {
-          "area": "川崎市",
-          "warnings": []
-        }
-      ]
-    },
     "nishi_rc": {
       "label": "西RC",
       "cityPrefix": "三田市",
@@ -31,15 +21,10 @@
         }
       ]
     },
-    "kudanshita": {
-      "label": "九段下オフィス",
-      "cityPrefix": "千代田区",
-      "areas": [
-        {
-          "area": "千代田区",
-          "warnings": []
-        }
-      ]
+    "kumamoto_qct": {
+      "label": "熊Q",
+      "cityPrefix": "熊本市中央区",
+      "areas": []
     }
   }
 }
