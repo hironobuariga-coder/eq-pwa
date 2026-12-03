@@ -1,14 +1,3 @@
 {
-  "active": {
-    "道央|長万部IC⇔豊浦IC": {
-      "road": "道央",
-      "section": "長万部IC⇔豊浦IC",
-      "direction": "",
-      "reason": "",
-      "firstSeenTs": "2026-12-02T03:00:00.000Z",
-      "lastSeenTs": "2026-12-02T03:00:00.000Z",
-      "startTime": "",
-      "source": "e_nexco_official_site"
-    }
-  }
+  "active": {}
 }
