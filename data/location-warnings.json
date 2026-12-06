@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 06:32:55+09:00",
+  "generated": "2026-12-06 11:42:22+09:00",
   "locations": {
     "higashi_rc": {
       "label": "東RC",
@@ -7,7 +7,12 @@
       "areas": [
         {
           "area": "川崎市",
-          "warnings": []
+          "warnings": [
+            {
+              "name": "強風注意報",
+              "status": "発表"
+            }
+          ]
         }
       ]
     },
@@ -70,7 +75,12 @@
       "areas": [
         {
           "area": "千代田区",
-          "warnings": []
+          "warnings": [
+            {
+              "name": "強風注意報",
+              "status": "発表"
+            }
+          ]
         }
       ]
     },
