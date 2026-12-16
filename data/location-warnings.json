@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-16 16:29:45+09:00",
+  "generated": "2026-12-17 03:16:37+09:00",
   "locations": {
-    "higashi_rc": {
-      "label": "東RC",
-      "cityPrefix": "川崎市",
-      "areas": [
-        {
-          "area": "川崎市",
-          "warnings": []
-        }
-      ]
-    },
     "kudanshita": {
       "label": "九段下オフィス",
       "cityPrefix": "千代田区",
