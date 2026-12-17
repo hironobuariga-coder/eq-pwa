@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17 22:21:27+09:00",
+  "generated": "2026-12-18 03:33:22+09:00",
   "locations": {
     "higashi_rc": {
       "label": "東RC",
@@ -7,6 +7,21 @@
       "areas": [
         {
           "area": "川崎市",
+          "warnings": [
+            {
+              "name": "濃霧注意報",
+              "status": "継続"
+            }
+          ]
+        }
+      ]
+    },
+    "naka_rc": {
+      "label": "中RC",
+      "cityPrefix": "稲沢市",
+      "areas": [
+        {
+          "area": "稲沢市",
           "warnings": []
         }
       ]
