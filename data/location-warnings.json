@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 07:26:52+09:00",
+  "generated": "2026-12-18 10:38:53+09:00",
   "locations": {
     "higashi_rc": {
       "label": "東RC",
@@ -10,7 +10,7 @@
           "warnings": [
             {
               "name": "濃霧注意報",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -35,7 +35,7 @@
           "warnings": [
             {
               "name": "濃霧注意報",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -50,7 +50,7 @@
           "warnings": [
             {
               "name": "濃霧注意報",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -65,7 +65,7 @@
           "warnings": [
             {
               "name": "濃霧注意報",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
