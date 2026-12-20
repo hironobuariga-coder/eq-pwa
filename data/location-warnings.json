@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 10:59:35+09:00",
+  "generated": "2026-12-20 16:53:22+09:00",
   "locations": {
     "higashi_rc": {
       "label": "東RC",
@@ -45,7 +45,7 @@
           "warnings": [
             {
               "name": "強風注意報",
-              "status": "発表"
+              "status": "継続"
             }
           ]
         }
