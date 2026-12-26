@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 15:35:33+09:00",
+  "generated": "2026-12-26 22:41:00+09:00",
   "locations": {
     "higashi_rc": {
       "label": "東RC",
@@ -7,12 +7,7 @@
       "areas": [
         {
           "area": "川崎市",
-          "warnings": [
-            {
-              "name": "強風注意報",
-              "status": "継続"
-            }
-          ]
+          "warnings": []
         }
       ]
     },
@@ -35,11 +30,11 @@
           "warnings": [
             {
               "name": "大雪注意報",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "name": "風雪注意報",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "name": "雷注意報",
@@ -47,11 +42,11 @@
             },
             {
               "name": "強風注意報",
-              "status": "解除"
+              "status": "発表"
             },
             {
               "name": "着雪注意報",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -66,11 +61,11 @@
           "warnings": [
             {
               "name": "大雪注意報",
-              "status": "継続"
+              "status": "解除"
             },
             {
               "name": "風雪注意報",
-              "status": "発表"
+              "status": "解除"
             },
             {
               "name": "雷注意報",
@@ -78,11 +73,11 @@
             },
             {
               "name": "強風注意報",
-              "status": "解除"
+              "status": "発表"
             },
             {
               "name": "着雪注意報",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -94,12 +89,7 @@
       "areas": [
         {
           "area": "千代田区",
-          "warnings": [
-            {
-              "name": "強風注意報",
-              "status": "継続"
-            }
-          ]
+          "warnings": []
         }
       ]
     },
