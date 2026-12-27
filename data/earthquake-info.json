@@ -1,20 +1,33 @@
 {
-  "generated": "2026-12-27 23:51:08+09:00",
+  "generated": "2026-12-28 04:25:13+09:00",
   "source": "jma_xml",
-  "time": "2026/12/27 22:14 (JST)",
-  "epicenter": "熊本県天草・芦北地方",
-  "depth": "",
-  "magnitude": "M2.8",
+  "time": "2026/12/28 00:03 (JST)",
+  "epicenter": "茨城県沖",
+  "depth": "約50km",
+  "magnitude": "M3.8",
   "maxShindo": "3",
   "tsunami": "この地震による津波の心配はありません。",
   "shindoAreas": [
     {
       "level": "3",
-      "area": "熊本県"
+      "area": "茨城県"
+    },
+    {
+      "level": "2",
+      "area": "栃木県"
+    },
+    {
+      "level": "1",
+      "area": "福島県・群馬県・埼玉県・千葉県"
     }
   ],
   "alertLevel": "normal",
   "affectedPrefs": [
-    "熊本県"
+    "茨城県",
+    "栃木県",
+    "福島県",
+    "群馬県",
+    "埼玉県",
+    "千葉県"
   ]
 }
