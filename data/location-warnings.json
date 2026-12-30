@@ -1,31 +1,6 @@
 {
-  "generated": "2026-12-30 09:32:58+09:00",
+  "generated": "2026-12-30 16:12:31+09:00",
   "locations": {
-    "higashi_rc": {
-      "label": "東RC",
-      "cityPrefix": "川崎市",
-      "areas": [
-        {
-          "area": "川崎市",
-          "warnings": [
-            {
-              "name": "乾燥注意報",
-              "status": "発表"
-            }
-          ]
-        }
-      ]
-    },
-    "naka_rc": {
-      "label": "中RC",
-      "cityPrefix": "稲沢市",
-      "areas": [
-        {
-          "area": "稲沢市",
-          "warnings": []
-        }
-      ]
-    },
     "nishi_rc": {
       "label": "西RC",
       "cityPrefix": "三田市",
