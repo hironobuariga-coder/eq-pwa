@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 20:19:31+09:00",
+  "generated": "2027-01-02 03:56:06+09:00",
   "locations": {
     "higashi_rc": {
       "label": "東RC",
@@ -10,10 +10,6 @@
           "warnings": [
             {
               "name": "強風注意報",
-              "status": "継続"
-            },
-            {
-              "name": "波浪注意報",
               "status": "継続"
             }
           ]
@@ -28,8 +24,8 @@
           "area": "稲沢市",
           "warnings": [
             {
-              "name": "強風注意報",
-              "status": "解除"
+              "name": "大雪注意報",
+              "status": "継続"
             }
           ]
         }
@@ -44,7 +40,11 @@
           "warnings": [
             {
               "name": "風雪注意報",
-              "status": "継続"
+              "status": "解除"
+            },
+            {
+              "name": "強風注意報",
+              "status": "発表"
             }
           ]
         }
@@ -59,7 +59,11 @@
           "warnings": [
             {
               "name": "風雪注意報",
-              "status": "継続"
+              "status": "解除"
+            },
+            {
+              "name": "強風注意報",
+              "status": "発表"
             }
           ]
         }
@@ -71,12 +75,7 @@
       "areas": [
         {
           "area": "千代田区",
-          "warnings": [
-            {
-              "name": "強風注意報",
-              "status": "継続"
-            }
-          ]
+          "warnings": []
         }
       ]
     },
