@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 12:11:39+09:00",
+  "generated": "2027-01-01 20:19:31+09:00",
   "locations": {
     "higashi_rc": {
       "label": "東RC",
@@ -29,7 +29,7 @@
           "warnings": [
             {
               "name": "強風注意報",
-              "status": "継続"
+              "status": "解除"
             }
           ]
         }
@@ -72,10 +72,6 @@
         {
           "area": "千代田区",
           "warnings": [
-            {
-              "name": "雷注意報",
-              "status": "継続"
-            },
             {
               "name": "強風注意報",
               "status": "継続"
